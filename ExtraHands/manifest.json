@@ -1,0 +1,9 @@
+{
+  "name": "ExtraHands",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Arisaya1/White-Knuckle-mods",
+  "description": "Adds two extra robot hands (left and right) that grab handholds and objects. Defaults to the DDMA android skin, supports all vanilla hand skins, and adds a Settings > Controls > EXTRA HANDS tab to rebind buttons and change skins.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
